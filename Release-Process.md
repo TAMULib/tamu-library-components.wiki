@@ -7,3 +7,4 @@
 * Cut new release from master branch on Github.
 * Run npm run build:docker.
 * Run npm run publish:docker.
+* Request deployment of the new docker tag from application deployment.

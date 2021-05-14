@@ -1,6 +1,6 @@
 * Ensure sprint branch has all the checks passing.
 * Update ChangeLog.md file.
-* Ensure proper version in `./package.json`.
+* Ensure proper version in ./package.json and ./projects/tl-elements/package.json.
 * Ensure proper dependency of @wvr/elements.
 * Merge sprint into master branch.
 * Close all issues from the sprint.

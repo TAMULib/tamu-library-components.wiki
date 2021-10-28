@@ -3,8 +3,6 @@ The most recent list is always available on the appropriate [TAMU Library Compon
 
 In addition to these, [Weaver Components](https://github.com/TAMULib/weaver-components/wiki/Weaver-Components-List) are also supported.
 
-
-
 ## Alert
 | | Description |
 | :--- | --- |
@@ -30,3 +28,35 @@ In addition to these, [Weaver Components](https://github.com/TAMULib/weaver-comp
 | Element | `<tl-card></tl-card>` |
 | Usage Example | https://tamulib.github.io/tamu-library-components/docs/usage/#TLCardBasic |
 | Specification | https://tamulib.github.io/tamu-library-components/docs/development/components/TlCardComponent.html |
+
+## Dropdown
+| | Description |
+| :--- | --- |
+| About | Provide a button that exposes a simple dropdown on some event such as a click or a mouse hover. |
+| Element | `<tl-dropdown></tl-dropdown>` |
+| Usage Example | https://tamulib.github.io/tamu-library-components/docs/usage/#TLDropDownBasic |
+| Specification | https://tamulib.github.io/tamu-library-components/docs/development/components/TlDropDownComponent.html |
+
+## Footer
+| | Description |
+| :--- | --- |
+| About | Provide a page footer. |
+| Element | `<tl-footer></tl-footer>` |
+| Usage Example | https://tamulib.github.io/tamu-library-components/docs/usage/#TLFooterBasic |
+| Specification | https://tamulib.github.io/tamu-library-components/docs/development/components/TlFooterComponent.html |
+
+## Header
+| | Description |
+| :--- | --- |
+| About | Provide a page header. |
+| Element | `<tl-header></tl-header>` |
+| Usage Example | https://tamulib.github.io/tamu-library-components/docs/usage/#TLHeaderBasic |
+| Specification | https://tamulib.github.io/tamu-library-components/docs/development/components/TlHeaderComponent.html |
+
+## Icon
+| | Description |
+| :--- | --- |
+| About | Provide an icon image. |
+| Element | `<tl-icon></tl-icon>` |
+| Usage Example | https://tamulib.github.io/tamu-library-components/docs/usage/#TLIconBasic |
+| Specification | https://tamulib.github.io/tamu-library-components/docs/development/components/TlIconComponent.html |

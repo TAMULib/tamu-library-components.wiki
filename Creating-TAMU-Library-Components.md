@@ -1,0 +1,1 @@
+Creating a TAMU Library Component is almost identical to [Creating Weaver Components](https://github.com/TAMULib/weaver-components/wiki/Creating-Weaver-Components) from the [Weaver Component project](https://github.com/TAMULib/weaver-components).

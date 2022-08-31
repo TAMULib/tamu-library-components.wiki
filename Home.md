@@ -7,3 +7,4 @@ Welcome to the tamu-library-components wiki!
   * [[Readme|https://github.com/TAMULib/tamu-library-components#readme]]
   * [[Specifications|https://tamulib.github.io/tamu-library-components/docs/development/modules/TLSharedModule.html]]
   * [[Usage Examples|https://tamulib.github.io/tamu-library-components/docs/usage/]]
+* [[Accessibility Scanning|accessibility-scanning]]
